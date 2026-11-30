@@ -67,7 +67,6 @@ The syllabus is available [here](syllabus.md). Please read it carefully to under
 
 ## Deliverable due dates (tentative)
 
-
 | Assessment     | Due date                                            |
 |----------------|-----------------------------------------------------|
 | hw1            | Sept 14, 11:59 pm                                   |
