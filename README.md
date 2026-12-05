@@ -67,8 +67,6 @@ The syllabus is available [here](syllabus.md). Please read it carefully to under
 
 ## Deliverable due dates (tentative)
 
-<!-- Usually the homework assignments will be due on Mondays (except next week) and will be released on Tuesdays. We'll also add the due dates in the [Calendar](https://htmlpreview.github.io/?https://github.com/UBC-CS/cpsc330/blob/master/docs/calendar.html). If you find inconsistencies in due dates, follow the due date in the Calendar. For this course, we'll assume that the [Calendar](https://htmlpreview.github.io/?https://github.com/UBC-CS/cpsc330/blob/master/docs/calendar.html) is always right! -->
-
 | Assessment     | Due date                                            |
 |----------------|-----------------------------------------------------|
 | hw1            | Sept 14, 11:59 pm                                   |
@@ -85,29 +83,6 @@ The syllabus is available [here](syllabus.md). Please read it carefully to under
 | hw9            | December 04, 11:59 pm                               |
 | **Final exam** | TBA                                                 |
 
-<!-- 
-
-| hw6            | TBD Nov 02, 11:59 pm      |
-| hw7            | Nov 09, 11:59 pm      |
-
-
-
-| Assessment     | Due date              | Where to find?                                                                     | Where to submit?                                                    |
-| -------------- | --------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| hw1            | Sept 09, 11:59 pm     | [GitHub repo](https://github.com/new?template_name=hw1&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| hw2            | Sept 16, 11:59 pm     | [GitHub repo](https://github.com/new?template_name=hw2&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| Syllabus quiz  | Sept 19, 11:59 pm     | PrairieLearn (access through [Canvas tab](https://canvas.ubc.ca/courses/170662))   | (access through [Canvas tab](https://canvas.ubc.ca/courses/170662)) |
-| hw3            | Sept 29, 11:59 pm     | [GitHub repo](https://github.com/new?template_name=hw3&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| hw4            | Oct 06, 11:59 pm      | [GitHub repo](https://github.com/new?template_name=hw4&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| **Midterm 1**  | Oct 15 and Oct 16     | PrairieLearn (ORCA, in person)                                                     | PrairieLearn (ORCA, in person)                                      |
-| hw5            | Oct 27, 11:59 pm      | [GitHub repo](https://github.com/new?template_name=hw5&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| hw6            | Nov 03, 11:59 pm      | [GitHub repo](https://github.com/new?template_name=hw6&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| **Midterm 2**  | Nov 13 and Nov 14     | PrairieLearn (ORCA, in person)                                                     | PrairieLearn (ORCA, in person)                                      |
-| hw7            | November 17, 11:59 pm | [GitHub repo](https://github.com/new?template_name=hw7&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| hw8            | November 24, 11:59 pm | [GitHub repo](https://github.com/new?template_name=hw8&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| hw9            | December 05, 11:59 pm | [GitHub repo](https://github.com/new?template_name=hw9&template_owner=ubc-cpsc330) | [Gradescope](https://www.gradescope.ca/courses/29785)               |
-| **Final exam** | TBA                   | PrairieLearn (ORCA, in person)                                                     | PrairieLearn (ORCA, in person)                                      | 
--->
 
 ## Lecture schedule (tentative)
 
@@ -162,7 +137,7 @@ Each instructor will use their own slides and/or Jupyter notebooks based on thes
 | 7    | Oct 21-23 | Tu5: Ensembles                         |                          |
 | 8    | Oct 28-30 | Tu6: Clustering                        |                          |
 | 9    | Nov 04-06 | Midterm 2 Prep                         |                          |
-| 10   | Nov 12-13 | Tutorials used as TA Office Hours      | All students are welcome to any tutorial on Thursday and Friday |
+| 10   | Nov 12-13 | Tutorials used as TA Office Hours (for HW7 only; MT2 content questions will not be answered)      | All students are welcome to any tutorial on Thursday and Friday |
 | 11   | Nov 18-20 | Tu7: LLMs                              |                          |
 | 12   | Nov 25-27 | Tu8: Time Series                       |                          |
 | 13   | Dec 02-04 | Tu9: Fairness                          |                          |
