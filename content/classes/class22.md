@@ -28,9 +28,10 @@ We recommend watching the rest of the Chapter 6 videos also - 6 short videos, 47
 
 ### Section 101 (Firas)
 
-<div>
+<!-- <div>
 <iframe src="https://firasm.github.io/cpsc330-slides/slides-22.html" width="100%" height="600px" frameBorder="0"> </iframe>
 </div>
+-->
 
 [Download the Slides from today](../../files/Lec22.pdf)
 

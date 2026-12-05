@@ -179,54 +179,53 @@ project:
             title: Slides (Sec 102)
           # - file: content/classes/mehrdad/class17.ipynb
           #   title: Notebook (Sec 103)
-        # - file: content/classes/class18.md
-        #   children:
-        #   - url: https://firasm.github.io/cpsc330-slides/slides-01.html
-        #     title: Slides (Sec 101)
-        #   - url: https://kvarada.github.io/cpsc330-slides/lecture-18.html
-        #     title: Slides (Sec 102)
-        #   # - file: content/classes/mehrdad/class18.ipynb
-        #   #   title: Notebook (Sec 103)
-        # - file: content/classes/class19.md
-        #   children:
-        #   - url: https://firasm.github.io/cpsc330-slides/slides-01.html
-        #     title: Slides (Sec 101)
-        #   - url: https://kvarada.github.io/cpsc330-slides/lecture-19.html
-        #     title: Slides (Sec 102)
-        #   # - file: content/classes/mehrdad/class19.ipynb
-        #   #   title: Notebook (Sec 103)
-        # - file: content/classes/class20.md
-        #   children:
-        #   - url: https://firasm.github.io/cpsc330-slides/slides-01.html
-        #     title: Slides (Sec 101)
-        #   - url: https://kvarada.github.io/cpsc330-slides/lecture-20.html
-        #     title: Slides (Sec 102)
-        #   # - file: content/classes/mehrdad/class20.ipynb
-        #   #   title: Notebook (Sec 103)
-        # - file: content/classes/class21.md
-        #   children:
-        #   - url: https://firasm.github.io/cpsc330-slides/slides-01.html
-        #     title: Slides (Sec 101)
-        #   - url: https://kvarada.github.io/cpsc330-slides/lecture-21.html
-        #     title: Slides (Sec 102)
-        #   # - file: content/classes/mehrdad/class21.ipynb
-        #   #   title: Notebook (Sec 103)
-        # - file: content/classes/class22.md
-        #   children:
-        #   - url: https://firasm.github.io/cpsc330-slides/slides-01.html
-        #     title: Slides (Sec 101)
-        #   - url: https://kvarada.github.io/cpsc330-slides/lecture-22.html
-        #     title: Slides (Sec 102)
-        #   # - file: content/classes/mehrdad/class22.ipynb
-        #   #   title: Notebook (Sec 103)
-        # - file: content/classes/class23.md
-        #   children:
-        #   - url: https://firasm.github.io/cpsc330-slides/slides-01.html
-        #     title: Slides (Sec 101)
-        #   - url: https://kvarada.github.io/cpsc330-slides/lecture-23.html
-        #     title: Slides (Sec 102)
-        #   # - file: content/classes/mehrdad/class23.ipynb
-        #   #   title: Notebook (Sec 103)
+        - file: content/classes/class18.md
+          children:
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-18.html
+            title: Slides (Sec 101)
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-18.html
+            title: Slides (Sec 102)
+          # - file: content/classes/mehrdad/class18.ipynb
+          #   title: Notebook (Sec 103)
+        - file: content/classes/class19.md
+          children:
+          - url: https://firasm.github.io/cpsc330-slides/slides-19.html
+            title: Slides (Sec 101)
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-19.html
+            title: Slides (Sec 102)
+          # - file: content/classes/mehrdad/class19.ipynb
+          #   title: Notebook (Sec 103)
+        - file: content/classes/class20.md
+          children:
+          - url: https://firasm.github.io/cpsc330-slides/slides-20.html
+            title: Slides (Sec 101)
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-20.html
+            title: Slides (Sec 102)
+          # - file: content/classes/mehrdad/class20.ipynb
+          #   title: Notebook (Sec 103)
+        - file: content/classes/class21.md
+          children:
+          - url: https://firasm.github.io/cpsc330-slides/slides-21.html
+            title: Slides (Sec 101)
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-21.html
+            title: Slides (Sec 102)
+          # - file: content/classes/mehrdad/class21.ipynb
+          #   title: Notebook (Sec 103)
+        - file: content/classes/class22.md
+          - url: https://firasm.github.io/cpsc330-slides/slides-22.html
+            title: Slides (Sec 101)
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-22.html
+            title: Slides (Sec 102)
+          # - file: content/classes/mehrdad/class22.ipynb
+          #   title: Notebook (Sec 103)
+        - file: content/classes/class23.md
+          children:
+          - url: https://firasm.github.io/cpsc330-slides/slides-01.html
+            title: Slides (Sec 101)
+          - url: https://kvarada.github.io/cpsc330-slides/lecture-23.html
+            title: Slides (Sec 102)
+          # - file: content/classes/mehrdad/class23.ipynb
+          #   title: Notebook (Sec 103)
     - file: content/tutorials/README.md
       title: Tutorials
       children:
