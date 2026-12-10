@@ -212,16 +212,16 @@ project:
           # - file: content/classes/mehrdad/class21.ipynb
           #   title: Notebook (Sec 103)
         - file: content/classes/class22.md
-          children:
-          - url: https://firasm.github.io/cpsc330-slides/slides-22.html
-            title: Slides (Sec 101)
-          - url: https://kvarada.github.io/cpsc330-slides/lecture-22.html
-            title: Slides (Sec 102)
+          # children:
+          # - url: https://firasm.github.io/cpsc330-slides/slides-22.html
+          #   title: Slides (Sec 101)
+          # - url: https://kvarada.github.io/cpsc330-slides/lecture-22.html
+          #   title: Slides (Sec 102)
           # - file: content/classes/mehrdad/class22.ipynb
           #   title: Notebook (Sec 103)
         - file: content/classes/class23.md
           children:
-          - url: https://firasm.github.io/cpsc330-slides/slides-01.html
+          - url: https://firasm.github.io/cpsc330-slides/slides-23.html
             title: Slides (Sec 101)
           - url: https://kvarada.github.io/cpsc330-slides/lecture-23.html
             title: Slides (Sec 102)
