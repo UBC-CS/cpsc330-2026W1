@@ -37,8 +37,7 @@ We recommend watching the rest of the Chapter 6 videos also - 6 short videos, 47
 
 ### Section 102 (Varada)
 
-...
-
+[Download the Slides from today](../../files/Lec22.pdf)
 
 ### Section 103 (Mehrdad)
 
